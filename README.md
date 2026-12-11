@@ -1,7 +1,7 @@
 # jahnavi_AI_For_Business_Portfolio<br>
 Applied AI for Business Learning Portfolio – Hands-On Projects<br>
 Applied AI Solutions for Business and Technology<br>
-jahnavi brahma<br>
+Name: jahnavi brahma<br>
 ## Reflection<br>
 
 Throughout this course, I gained practical knowledge of artificial intelligence and machine learning through a series of hands-on projects. These assignments helped me understand how different machine learning techniques can be applied to solve business and technology problems.<br>
