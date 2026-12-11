@@ -30,5 +30,5 @@ I used Generative AI throughout this course as a supplementary learning resource
 
 ## Link to the Project Notebooks<br>
 
-[Link to Project on Google] https://drive.google.com/drive/folders/12VehsjoKqBmh6S8xQl2o7Se2nLn1QAfG?usp=sharing<br>
+[Link to Project on Google] https://drive.google.com/drive/folders/12VehsjoKqBmh6S8xQl2o7Se2nLn1QAfG?usp=sharing
 
